@@ -1,0 +1,19 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:rgb(180, 160, 142);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+input[type="reset"]:hover {
+    background-color: #d32f2f;
+}
